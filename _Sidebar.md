@@ -6,8 +6,8 @@
 
 **Diagramas**
 * [Diagrama de Casos de Uso](https://github.com/lucca456/GOFO-CC8550/wiki/Casos-de-Uso)
-* [Diagrama de Sequência]()
-* [Diagrama de Classe]()
+* [Diagrama de Sequência](https://github.com/lucca456/GOFO-CC8550/wiki/Diagrama-de-Sequ%C3%AAncia)
+* [Diagrama de Classe](https://github.com/lucca456/GOFO-CC8550/wiki/Diagrama-de-Classe)
 
 
 **Especificações**
