@@ -3,6 +3,9 @@
 * [Home](https://github.com/lucca456/GOFO-CC8550/wiki)
 * [Modelo de Domínio](https://github.com/lucca456/GOFO-CC8550/wiki/Modelo-de-Dom%C3%ADnio)
 
+**Diagramas**
+* [Casos de Uso](https://github.com/lucca456/GOFO-CC8550/wiki/Casos-de-Uso)
+
 **Especificações**
 * [UC_01 | Registrar](https://github.com/lucca456/GOFO-CC8550/wiki/UC_01-%7C-Registrar)
 * [UC_02 | Pesquisar por campos](https://github.com/lucca456/GOFO-CC8550/wiki/UC_02-%7C-Pesquisar-por-campos)
