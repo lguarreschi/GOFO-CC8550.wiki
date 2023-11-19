@@ -3,8 +3,12 @@
 * [Home](https://github.com/lucca456/GOFO-CC8550/wiki)
 * [Modelo de Domínio](https://github.com/lucca456/GOFO-CC8550/wiki/Modelo-de-Dom%C3%ADnio)
 
+
 **Diagramas**
-* [Casos de Uso](https://github.com/lucca456/GOFO-CC8550/wiki/Casos-de-Uso)
+* [Diagrama de Casos de Uso](https://github.com/lucca456/GOFO-CC8550/wiki/Casos-de-Uso)
+* [Diagrama de Sequência]()
+* [Diagrama de Classe]()
+
 
 **Especificações**
 * [UC_01 | Registrar](https://github.com/lucca456/GOFO-CC8550/wiki/UC_01-%7C-Registrar)
