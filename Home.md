@@ -17,9 +17,3 @@ O administrador tem autoridade para gerenciar os campos no sistema, podendo susp
 
 ### 3.3 Jogador
 O jogador, após se registrar, pode buscar e reservar campos. Ele tem a liberdade de escolher locais, datas e horários, efetuando o pagamento através de sua eWallet. O sistema atualiza automaticamente o status das reservas, e o jogador pode até convidar seus amigos para a partida, facilitando a organização do jogo.
-
-| Nome                           | RA        |
-|--------------------------------|-----------|
-| Camylla Lima Dias              | 222170052 |
-| Lucca Bonsi Guarreschi         | 221200165 |
-| João Vitor de Souza Lisboa     | 221200827 |
