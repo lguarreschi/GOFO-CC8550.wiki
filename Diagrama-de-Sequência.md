@@ -1,1 +1,2 @@
+## Add Playgroundo [(UC_14 | Registrar dados do campo)](https://github.com/lucca456/GOFO-CC8550/wiki/Casos-de-Uso#diagrama-uc-refinado)
 ![](https://github.com/lucca456/GOFO-CC8550/blob/master/GOFO%20Sequence%20Diagram/Add%20PlayGround/SequenceDiagram1.png?raw=true)
