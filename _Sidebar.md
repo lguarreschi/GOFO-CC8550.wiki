@@ -4,7 +4,21 @@
 * [Modelo de Domínio](https://github.com/lucca456/GOFO-CC8550/wiki/Modelo-de-Dom%C3%ADnio)
 
 **Especificações**
-* [Especificação](https://github.com/lucca456/GOFO-CC8550/wiki/Especifica%C3%A7%C3%A3o)
+* [UC_01 | Registrar](https://github.com/lucca456/GOFO-CC8550/wiki/UC_01-%7C-Registrar)
+* [UC_02 | Pesquisar por campos](https://github.com/lucca456/GOFO-CC8550/wiki/UC_02-%7C-Pesquisar-por-campos)
+* [UC_03 | Reservar campo](https://github.com/lucca456/GOFO-CC8550/wiki/UC_03-%7C-Reservar-campo)
+* [UC_04 | Pagar o valor](https://github.com/lucca456/GOFO-CC8550/wiki/UC_04-%7C-Pagar-o-valor)
+* [UC_05 | Aprovação dos dados](https://github.com/lucca456/GOFO-CC8550/wiki/UC_05-%7C-Aprova%C3%A7%C3%A3o-dos-dados)
+* [UC_06 | Criar time](https://github.com/lucca456/GOFO-CC8550/wiki/UC_06-%7C-Criar-time)
+* [UC_07 | Enviar convite](https://github.com/lucca456/GOFO-CC8550/wiki/UC_07-%7C-Enviar-convite)
+* [UC_08 | Cancelar reserva](https://github.com/lucca456/GOFO-CC8550/wiki/UC_08-%7C-Cancelar-reserva)
+* [UC_09 | Reportar](https://github.com/lucca456/GOFO-CC8550/wiki/UC_09-%7C-Reportar)
+* [UC_10 | Suspender campo](https://github.com/lucca456/GOFO-CC8550/wiki/UC_10-%7C--Suspender-campo)
+* [UC_11 | Carteira eletrônica](https://github.com/lucca456/GOFO-CC8550/wiki/UC_11-%7C-Carteira-eletr%C3%B4nica)
+* [UC_12 | Depositar](https://github.com/lucca456/GOFO-CC8550/wiki/UC_12-%7C-Depositar)
+* [UC_13 | Retirar](https://github.com/lucca456/GOFO-CC8550/wiki/UC_13-%7C-Retirar)
+* [UC_14 | Registrar dados do campo](https://github.com/lucca456/GOFO-CC8550/wiki/UC_14-%7C-Registrar-dados-do-campo)
+
 
 **Testes**
 * [Teste de Casos de Uso](https://github.com/lucca456/GOFO-CC8550/wiki/Teste-de-Casos-de-Uso)📝
