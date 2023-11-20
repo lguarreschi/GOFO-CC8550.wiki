@@ -32,6 +32,8 @@
 * [UC_02](https://github.com/lucca456/GOFO-CC8550/wiki/UC_02)
 * [UC_03](https://github.com/lucca456/GOFO-CC8550/wiki/UC_03)
 * [UC_04](https://github.com/lucca456/GOFO-CC8550/wiki/UC_04)
+* [UC_05](https://github.com/lucca456/GOFO-CC8550/wiki/UC_05)
+
 
 **Issues**
 * [Issues]()
