@@ -1,14 +1,13 @@
 **GOFO ⚽🏃**
 * [Integrantes](https://github.com/lucca456/GOFO-CC8550/wiki/Integrantes)
 * [Home](https://github.com/lucca456/GOFO-CC8550/wiki)
-* [Modelo de Domínio](https://github.com/lucca456/GOFO-CC8550/wiki/Modelo-de-Dom%C3%ADnio)
 
 
 **Diagramas**
 * [Diagrama de Casos de Uso](https://github.com/lucca456/GOFO-CC8550/wiki/Casos-de-Uso)
 * [Diagrama de Sequência](https://github.com/lucca456/GOFO-CC8550/wiki/Diagrama-de-Sequ%C3%AAncia)
 * [Diagrama de Classe](https://github.com/lucca456/GOFO-CC8550/wiki/Diagrama-de-Classe)
-
+* [Modelo de Domínio](https://github.com/lucca456/GOFO-CC8550/wiki/Modelo-de-Dom%C3%ADnio)
 
 **Especificações**
 * [UC_01 | Registrar](https://github.com/lucca456/GOFO-CC8550/wiki/UC_01-%7C-Registrar)
