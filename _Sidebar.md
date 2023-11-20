@@ -28,7 +28,8 @@
 * [UC_15 | Aprovar dados do campo](https://github.com/lucca456/GOFO-CC8550/wiki/UC_15-%7C-Aprovar-dados-do-campo)
 
 **Teste de Casos de Uso**
-* [Teste de Casos de Uso](https://github.com/lucca456/GOFO-CC8550/wiki/Teste-de-Casos-de-Uso)
+* [UC_01](https://github.com/lucca456/GOFO-CC8550/wiki/UC_01)
+* [UC_02](https://github.com/lucca456/GOFO-CC8550/wiki/UC_02)
 
 **Issues**
 * [Issues]()🐞
