@@ -32,7 +32,16 @@
 * [UC_03](https://github.com/lucca456/GOFO-CC8550/wiki/UC_03)
 * [UC_04](https://github.com/lucca456/GOFO-CC8550/wiki/UC_04)
 * [UC_05](https://github.com/lucca456/GOFO-CC8550/wiki/UC_05)
-
+* [UC_06](https://github.com/lucca456/GOFO-CC8550/wiki/UC_06)
+* [UC_07](https://github.com/lucca456/GOFO-CC8550/wiki/UC_07)
+* [UC_08](https://github.com/lucca456/GOFO-CC8550/wiki/UC_08)
+* [UC_09](https://github.com/lucca456/GOFO-CC8550/wiki/UC_09)
+* [UC_10](https://github.com/lucca456/GOFO-CC8550/wiki/UC_10)
+* [UC_11](https://github.com/lucca456/GOFO-CC8550/wiki/UC_11)
+* [UC_12](https://github.com/lucca456/GOFO-CC8550/wiki/UC_12)
+* [UC_13](https://github.com/lucca456/GOFO-CC8550/wiki/UC_13)
+* [UC_14](https://github.com/lucca456/GOFO-CC8550/wiki/UC_14)
+* [UC_15](https://github.com/lucca456/GOFO-CC8550/wiki/UC_15)
 
 **Issues**
 * [Issues]()
