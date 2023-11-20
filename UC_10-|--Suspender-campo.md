@@ -1,11 +1,30 @@
-| Item                | Descrição |
-|---------------------|-----------|
-| ID do Caso de Uso   | UC_10     |
-| Nome do Caso de Uso | Suspender Campo |
-| Atores Envolvidos   | Administrador |
-| Descrição           | Permite ao administrador suspender um campo devido a atividades fraudulentas ou muitas reclamações dos jogadores. |
-| Pré-condições       | O administrador deve estar logado no sistema. Deve haver razões válidas para a suspensão, como fraudes ou reclamações. |
-| Pós-condições       | O campo é suspenso, não estando disponível para novas reservas até que seja reativado. |
-| Fluxo Principal     | 1. Administrador acessa a funcionalidade de suspender campos.<br>2. O sistema solicita o nome do campo a ser suspendido.<br>3.o administrador fornce o nome do campo<br>4. O sistema suspende o campo e atualiza seu status. |
-| Fluxo Alternativo   | 1. Administrador acessa a funcionalidade de suspender campos.<br>2. O sistema solicita o nome do campo a ser suspendido.<br>3. O administrador fornce o nome do campo<br>4. O sistema não encontra o nome do campo solicitado e solicita novamente o nome do campo |
-| Critério de Aceitação | A suspensão do campo é bem-sucedida se o status do campo for atualizado no sistema e o proprietário for notificado. O campo não deve estar disponível para reservas durante o período de suspensão. |
+| Cenários  | Fluxo Principal | Fluxo Alternativo |
+|-----------|-----------------|-------------------|
+| Cenário 1 | Fluxo principal | -                 |
+| Cenário 2 | Fluxo principal | Fluxo alternativo |
+
+<br>
+
+| Item              | Descrição |
+|-------------------|-----------|
+| Contador          | Cenário 1 - Fluxo Principal |
+| Criticidade       | Alta |
+| Localização       | Painel administrativo de gerenciamento de campos no sistema |
+| Objetos de Teste  | Funcionalidade de suspensão de campo |
+| Casos de Teste    | Teste de suspensão bem-sucedida de campo de futebol |
+| Pré-Condição      | O administrador está logado no sistema e identificou um campo para suspensão devido a atividades fraudulentas ou reclamações. |
+| Procedimento      | 1. Acessar a funcionalidade de suspensão de campos no painel administrativo.<br>2. O sistema solicita o nome do campo a ser suspendido.<br>3. O administrador fornece o nome do campo.<br>4. O sistema suspende o campo e atualiza seu status para 'suspenso'. |
+| Resultado Esperado| O campo é suspenso com sucesso, seu status é atualizado no sistema, e o proprietário do campo é notificado sobre a suspensão. |
+
+<br>
+
+| Item              | Descrição |
+|-------------------|-----------|
+| Contador          | Cenário 2 - Fluxo Alternativo |
+| Criticidade       | Média |
+| Localização       | Painel administrativo de gerenciamento de campos no sistema com erro de identificação |
+| Objetos de Teste  | Funcionalidade de suspensão de campo com entrada de dados incorreta |
+| Casos de Teste    | Teste de tentativa de suspensão de campo com nome incorreto |
+| Pré-Condição      | O administrador está logado no sistema e tenta suspender um campo com nome incorreto ou inexistente. |
+| Procedimento      | 1. Acessar a funcionalidade de suspensão de campos no painel administrativo.<br>2. O sistema solicita o nome do campo a ser suspendido.<br>3. O administrador fornece um nome de campo que não existe ou está incorreto.<br>4. O sistema não encontra o campo e solicita novamente o nome do campo. |
+| Resultado Esperado| O sistema não encontra o campo com o nome fornecido e solicita que o administrador forneça um nome válido para prosseguir com a suspensão. |
