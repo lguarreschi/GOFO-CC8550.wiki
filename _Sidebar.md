@@ -30,6 +30,7 @@
 **Teste de Casos de Uso**
 * [UC_01](https://github.com/lucca456/GOFO-CC8550/wiki/UC_01)
 * [UC_02](https://github.com/lucca456/GOFO-CC8550/wiki/UC_02)
+* [UC_03](https://github.com/lucca456/GOFO-CC8550/wiki/UC_03)
 
 **Issues**
 * [Issues]()
