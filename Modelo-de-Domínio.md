@@ -1,1 +1,1 @@
-k
+![](https://github.com/lucca456/GOFO-CC8550/blob/master/GOFO%20modelo%20de%20dominio/modelodedominio.png)
