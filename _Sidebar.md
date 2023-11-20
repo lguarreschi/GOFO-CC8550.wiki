@@ -27,7 +27,12 @@
 * [UC_14 | Registrar dados do campo](https://github.com/lucca456/GOFO-CC8550/wiki/UC_14-%7C-Registrar-dados-do-campo)
 * [UC_15 | Aprovar dados do campo](https://github.com/lucca456/GOFO-CC8550/wiki/UC_15-%7C-Aprovar-dados-do-campo)
 
-**Testes**
-* [Teste de Casos de Uso](https://github.com/lucca456/GOFO-CC8550/wiki/Teste-de-Casos-de-Uso)📝
+**Teste de Casos de Uso**
+* [Teste de Casos de Uso](https://github.com/lucca456/GOFO-CC8550/wiki/Teste-de-Casos-de-Uso)
+
+**Issues**
 * [Issues]()🐞
+
+
+**CI**
 * [CI - Actions]()⚙️
