@@ -32,8 +32,8 @@
 * [UC_02](https://github.com/lucca456/GOFO-CC8550/wiki/UC_02)
 
 **Issues**
-* [Issues]()🐞
+* [Issues]()
 
 
 **CI**
-* [CI - Actions]()⚙️
+* [Actions]()
