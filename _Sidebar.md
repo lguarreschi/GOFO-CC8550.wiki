@@ -10,6 +10,12 @@
 * [Modelo de Domínio](https://github.com/lucca456/GOFO-CC8550/wiki/Modelo-de-Dom%C3%ADnio)
 * [Máquina de Estado](https://github.com/lucca456/GOFO-CC8550/wiki/M%C3%A1quina-de-Estado)
 
+**CI**
+* [Actions](https://github.com/lucca456/GOFO-CC8550/actions)
+
+**Issues**
+* [Issues](https://github.com/lucca456/GOFO-CC8550/issues)
+
 **Especificações**
 * [UC_01 | Registrar](https://github.com/lucca456/GOFO-CC8550/wiki/UC_01-%7C-Registrar)
 * [UC_02 | Pesquisar por campos](https://github.com/lucca456/GOFO-CC8550/wiki/UC_02-%7C-Pesquisar-por-campos)
@@ -43,10 +49,3 @@
 * [UC_13](https://github.com/lucca456/GOFO-CC8550/wiki/UC_13)
 * [UC_14](https://github.com/lucca456/GOFO-CC8550/wiki/UC_14)
 * [UC_15](https://github.com/lucca456/GOFO-CC8550/wiki/UC_15)
-
-
-**CI**
-* [Actions](https://github.com/lucca456/GOFO-CC8550/actions)
-
-**Issues**
-* [Issues](https://github.com/lucca456/GOFO-CC8550/issues)
