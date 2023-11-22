@@ -44,9 +44,9 @@
 * [UC_14](https://github.com/lucca456/GOFO-CC8550/wiki/UC_14)
 * [UC_15](https://github.com/lucca456/GOFO-CC8550/wiki/UC_15)
 
-**Issues**
-* [Issues]()
-
 
 **CI**
 * [Actions](https://github.com/lucca456/GOFO-CC8550/actions)
+
+**Issues**
+* [Issues]()
