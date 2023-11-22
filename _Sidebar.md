@@ -49,4 +49,4 @@
 * [Actions](https://github.com/lucca456/GOFO-CC8550/actions)
 
 **Issues**
-* [Issues]()
+* [Issues](https://github.com/lucca456/GOFO-CC8550/issues)
