@@ -49,4 +49,4 @@
 
 
 **CI**
-* [Actions]()
+* [Actions](https://github.com/lucca456/GOFO-CC8550/actions)
