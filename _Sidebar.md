@@ -8,6 +8,7 @@
 * [Diagrama de Sequência](https://github.com/lucca456/GOFO-CC8550/wiki/Diagrama-de-Sequ%C3%AAncia)
 * [Diagrama de Classe](https://github.com/lucca456/GOFO-CC8550/wiki/Diagrama-de-Classe)
 * [Modelo de Domínio](https://github.com/lucca456/GOFO-CC8550/wiki/Modelo-de-Dom%C3%ADnio)
+* [Máquina de Estado](https://github.com/lucca456/GOFO-CC8550/wiki/M%C3%A1quina-de-Estado)
 
 **Especificações**
 * [UC_01 | Registrar](https://github.com/lucca456/GOFO-CC8550/wiki/UC_01-%7C-Registrar)
