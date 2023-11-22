@@ -1,0 +1,1 @@
+![](https://github.com/lucca456/GOFO-CC8550/blob/master/GOFO%20State%20Machine/GOFO%20State%20Chart.png)
